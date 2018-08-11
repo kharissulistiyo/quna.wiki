@@ -31,4 +31,4 @@ Go to _Customize > Colors_.
 The demo uses simple single post layout where sidebar disabled. To do so, go to _Customize > Post_; and check on the option that reads "Hide right sidebar on single post?". 
 
 ## Disable sidebar on homepage 
-Go to Customize > Page; check on the option that reads "Hide right sidebar on home/blog archive page?". In this section you may also want to hide sidebar on default page template. Additionally you can disable comment on homepage and hide its page title as well. 
+Go to _Customize > Page_; check on the option that reads "Hide right sidebar on home/blog archive page?". In this section you may also want to hide sidebar on default page template. Additionally you can disable comment on homepage and hide its page title as well. 
