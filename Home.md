@@ -21,7 +21,7 @@ Go to _Customize > Header Image_; and select/upload an image.
 Go to _Customize > Social Profiles_. Header will display your active social profiles. Use the [risbl-social] shortcode to insert it in post or text widget. 
 
 ## Replicate home page layout
-Create a new blank page; enable Text mode on the editor and paste [this HTML code](https://gist.githubusercontent.com/kharissulistiyo/d6f1b6e51b0a7f5f3f80815919532516/raw/20cccb2366356e5212d5b183f98c1aad93ccd8cf/quna-homepage.html). To set it as your static front page, go to Settings > Reading; choose a static page on homepage displays option and choose your newly created page for Homepage. Select a blog page when needed. 
+Create a new blank page; enable Text mode on the editor and paste [this HTML code](https://gist.githubusercontent.com/kharissulistiyo/d6f1b6e51b0a7f5f3f80815919532516/raw/20cccb2366356e5212d5b183f98c1aad93ccd8cf/quna-homepage.html). Switch back to visual mode and make your own image and content adjustments. To set it as your static front page, go to _Settings > Reading_ menu; choose a static page on homepage displays option and choose your newly created page for Homepage. Select a blog page when needed. 
 
 ## Display Instagram images
 
