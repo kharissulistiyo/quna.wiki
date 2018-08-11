@@ -14,17 +14,17 @@ Main features:
 
 ## Set header image
 
-Go to Customize > Header Image; and select/upload an image. 
+Go to _Customize > Header Image_; and select/upload an image. 
 
 ## Set social profiles
 
-Go to Customize > Social Profiles. Header will display your active social profiles. Use the [risbl-social] shortcode to insert it in post or text widget. 
+Go to _Customize > Social Profiles_. Header will display your active social profiles. Use the [risbl-social] shortcode to insert it in post or text widget. 
 
 ## Replicate home page layout
 ## Display Instagram images
 
-Go to Customize > Social Feeds; and enter your Instagram username (without @). Before doing so, you're required to install and activate [the WP Instagram Widget](https://wordpress.org/plugins/wp-instagram-widget/)
+Go to _Customize > Social_ Feeds; and enter your Instagram username (without @). Before doing so, you're required to install and activate [the WP Instagram Widget](https://wordpress.org/plugins/wp-instagram-widget/).
 
 ## Change main color
 
-Go to Customize > Colors. 
+Go to _Customize > Colors_. 
