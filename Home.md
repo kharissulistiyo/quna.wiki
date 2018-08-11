@@ -2,7 +2,7 @@
 
 # Quna Documentation
 
-Main features:
+**Main features:**
 - Custom logo
 - Custom header image
 - Social profiles
