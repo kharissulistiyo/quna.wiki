@@ -22,9 +22,9 @@ Go to _Customize > Social Profiles_. Header will display your active social prof
 /**
  * Shortcode init
  */
-add_action('init', 'risbl18_shortcode_init');
-function risbl18_shortcode_init() {
-   add_shortcode('risbl-social', 'risbl18_social_profiles_icons');
+add_action('init', 'quna_shortcode_init');
+function quna_shortcode_init() {
+   add_shortcode('risbl-social', 'quna_social_profiles_icons');
 }
 ```
 
