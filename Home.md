@@ -15,6 +15,9 @@
 ## Set header image
 Go to _Customize > Header Image_; and select/upload an image. 
 
+## Enable header call-to-action button
+Go to _Customize > Header__. Ensure the "Display CTA button on header?" option is enabled. 
+
 ## Set social profiles
 Go to _Customize > Social Profiles_. Header will display your active social profiles. Use the `[risbl-social]` shortcode to insert it in post or text widget. Before doing so, add this function with [the Code Snippets plugin](https://wordpress.org/plugins/code-snippets/). 
 
