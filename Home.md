@@ -1,4 +1,4 @@
-![Quna WordPress Theme](https://kharis.risbl.co/wp-content/uploads/2018/08/screenshot.png)
+![Quna WordPress Theme](https://demo.kharis.risbl.co/wp-content/uploads/2018/12/screenshot.png)
 
 # Quna Documentation
 
@@ -16,7 +16,7 @@
 Go to _Customize > Header Image_; and select/upload an image. 
 
 ## Enable header call-to-action button
-Go to _Customize > Header__. Ensure the "Display CTA button on header?" option is enabled. 
+Go to _Customize > Header_. Ensure the "Display CTA button on header?" option is enabled. 
 
 ## Set social profiles
 Go to _Customize > Social Profiles_. Header will display your active social profiles. Use the `[risbl-social]` shortcode to insert it in post or text widget. Before doing so, add this function with [the Code Snippets plugin](https://wordpress.org/plugins/code-snippets/). 
