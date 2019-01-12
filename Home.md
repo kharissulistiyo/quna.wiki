@@ -18,7 +18,7 @@ Once Quna is activated, go to **_Appearance > Install Plugins_** to install and 
 ## One click demo import 
 You can import the pre-defined homepages and other supporting pages by going to **_Appearance > Import Demo Data_**. This option is only available if the **One Click Demo Import** plugin is enabled. 
 
-[Enable imported page as site's front page](https://github.com/kharissulistiyo/quna/wiki/Home/_edit#replicate-home-page-layout)
+[Enable imported page as site's front page](https://github.com/kharissulistiyo/quna/wiki#replicate-home-page-layout)
 
 ## Set header image
 Go to _**Customize > Header Image**_; and select/upload an image. 
