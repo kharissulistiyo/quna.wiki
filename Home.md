@@ -12,14 +12,30 @@
 - Custom Google Fonts
 - Color customization
 
+## First thing first 
+Once Quna is activated, go to **_Appearance > Install Plugins_** to install and activate all required plugins. 
+
+## One click demo import 
+You can import the pre-defined homepages and other supporting pages by going to **_Appearance > Import Demo Data_**. This option is only available if the **One Click Demo Import** plugin is enabled. 
+
+[Enable imported page as site's front page](https://github.com/kharissulistiyo/quna/wiki/Home/_edit#replicate-home-page-layout)
+
 ## Set header image
-Go to _Customize > Header Image_; and select/upload an image. 
+Go to _**Customize > Header Image**_; and select/upload an image. 
+
+For landing page with Frontpage template enabled, you can choose the header image from **_Custom Header_** option. This option appears in the page editing panel after **Unique Headers** plugin enabled. 
+
+![Page custom header](https://themes.weeizz.com/wp-content/uploads/2019/01/quna-custom-header.png)
+
+It overrides the image uploaded in **_Customize > Header Image_**. 
+
+Please not that importing the demo data might not automatically set page's custom header. Thus you'd need to upload it yourself. 
 
 ## Enable header call-to-action button
-Go to _Customize > Header_. Ensure the "Display CTA button on header?" option is enabled. 
+Go to _**Customize > Header**_. Ensure the "Display CTA button on header?" option is enabled. 
 
 ## Set social profiles
-Go to _Customize > Social Profiles_. Header will display your active social profiles. Use the `[risbl-social]` shortcode to insert it in post or text widget. Before doing so, add this function with [the Code Snippets plugin](https://wordpress.org/plugins/code-snippets/). 
+Go to _**Customize > Social Profiles**_. Header will display your active social profiles. Use the `[risbl-social]` shortcode to insert it in post or text widget. Before doing so, add this function with [the Code Snippets plugin](https://wordpress.org/plugins/code-snippets/). 
 
 ```
 /**
@@ -32,19 +48,21 @@ function quna_shortcode_init() {
 ```
 
 ## Replicate home page layout
-Create a new blank page; enable Text mode on the editor and paste [this HTML code](https://gist.githubusercontent.com/kharissulistiyo/d6f1b6e51b0a7f5f3f80815919532516/raw/20cccb2366356e5212d5b183f98c1aad93ccd8cf/quna-homepage.html). Switch back to visual mode and make your own image and content adjustments. To set it as your static front page, go to _Settings > Reading_ menu; choose a static page on homepage displays option and choose your newly created page for Homepage. Select a blog page when needed. 
+You can use the _**Import Demo Data**_ menu under _**Dashboard > Appearance**_.
+
+The imported page is actually a normal page and won't appear in your site's front page until you select it to act like so. To set it as your static front page, go to _**Settings > Reading**_ menu; choose a static page on homepage displays option and choose your newly created page for Homepage. Select a blog page when needed. 
 
 ## Display Instagram images
 Go to _Customize > Social_ Feeds; and enter your Instagram username (without @). Before doing so, you're required to install and activate [the WP Instagram Widget](https://wordpress.org/plugins/wp-instagram-widget/).
 
 ## Change main color
-Go to _Customize > Colors_. 
+Go to _**Customize > Colors**_. 
 
 ## Disable sidebar on single post 
-The demo uses simple single post layout where sidebar disabled. To do so, go to _Customize > Post_; and check on the option that reads "Hide right sidebar on single post?". 
+The demo uses simple single post layout where sidebar disabled. To do so, go to _**Customize > Post**_; and check on the option that reads "Hide right sidebar on single post?". 
 
 ## Disable sidebar on homepage 
-Go to _Customize > Page_; check on the option that reads "Hide right sidebar on home/blog archive page?". In this section you may also want to hide sidebar on default page template. Additionally you can disable comment on homepage and hide its page title as well. 
+Go to _**Customize > Page**_; check on the option that reads "Hide right sidebar on home/blog archive page?". In this section you may also want to hide sidebar on default page template. Additionally you can disable comment on homepage and hide its page title as well. 
 
 ## Contact/support 
 Send an email to _**kharisblank#gmail^com**_ if you have something I can help. 
