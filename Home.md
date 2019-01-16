@@ -64,7 +64,7 @@ Go to _**Customize > Colors**_.
 
 More richer colors personalization comes since version 1.0.5. It's availabe under _**Appearance > Customize > Quna Options > Colors**_. It requires [Kirki plugin](https://wordpress.org/plugins/kirki/) enabled. 
 
-![Quna colors options](https://themes.weeizz.com/wp-content/uploads/2019/01/quna-customize-colors.gif)
+![Quna colors options](https://themes.weeizz.com/wp-content/uploads/2019/01/quna-customize-colors-2.gif)
 
 ## Disable sidebar on single post 
 The demo uses simple single post layout where sidebar disabled. To do so, go to _**Customize > Post**_; and check on the option that reads "Hide right sidebar on single post?". 
