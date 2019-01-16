@@ -78,3 +78,6 @@ Send an email to _**kharisblank#gmail^com**_ if you have something I can help.
 _replace # with @_
 
 _replace ^ with ._
+
+## Changelogs 
+Open the theme's _readme.txt_ file or visit [this link](https://git.io/fhWoO). 
