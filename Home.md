@@ -62,7 +62,7 @@ Go to _Customize > Social_ Feeds; and enter your Instagram username (without @).
 ## Change main color
 Go to _**Customize > Colors**_. 
 
-More richer colors personalization comes in the version 1.0.5. It's availabe under _**Appearance > Customize > Quna Options > Colors**_. It requires [Kirki plugin](https://wordpress.org/plugins/kirki/) enabled. 
+More richer colors personalization comes since version 1.0.5. It's availabe under _**Appearance > Customize > Quna Options > Colors**_. It requires [Kirki plugin](https://wordpress.org/plugins/kirki/) enabled. 
 
 ![Quna colors options](https://themes.weeizz.com/wp-content/uploads/2019/01/quna-customize-colors.gif)
 
