@@ -1,4 +1,4 @@
-_You can also get these changelogs in the theme's readme.txt file._
+_These changelogs also can be found in the theme's readme.txt file._
 
 = 1.0.4 - January 12 2019 =
 * Add plugin recommendation
