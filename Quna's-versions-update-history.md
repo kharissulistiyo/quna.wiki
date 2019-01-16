@@ -1,4 +1,11 @@
+# Latest version 1.0.5
+
 _These changelogs also can be found in the theme's readme.txt file._
+
+= 1.0.5 - January 16 2019 =
+* Add color options in customizer
+* Fix spacing bug on Instagram photos viewed on mobile screen
+* Update image license
 
 = 1.0.4 - January 12 2019 =
 * Add plugin recommendation
