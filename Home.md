@@ -38,6 +38,11 @@ Please not that importing the demo data might not automatically set page's custo
 ## Enable header call-to-action button
 Go to _**Customize > Header**_. Ensure the "Display CTA button on header?" option is enabled. 
 
+## Enable sticky menu 
+Main menu can be set to be sticking or floating on top of the screen upon screen scrolls. This option is in _**Appearance > Customize > Quna Options > Header**_. It presents only if [Quna Design Pack plugin](https://themes.weeizz.com/quna-design-pack/) is activated; and not working on Quna version older than 1.0.6. If you're running version 1.0.6 or later, the Quna Design Pack plugin can be installed through _**Appearance > Install Plugins**_ menu. 
+
+Visit [this link](https://themes.weeizz.com/quna-design-pack/) to know more about extra features of this plugin. 
+
 ## Set social profiles
 Go to _**Customize > Social Profiles**_. Header will display your active social profiles. Use the `[risbl-social]` shortcode to insert it in post or text widget. Before doing so, add this function with [the Code Snippets plugin](https://wordpress.org/plugins/code-snippets/). 
 
