@@ -1,6 +1,18 @@
-# Latest version 1.0.5
+# Latest version 1.0.7
 
 _These changelogs also can be found in the theme's readme.txt file._
+
+= 1.0.7 - February 31 2019 =
+* Fix improper background color on input fields
+* Update sticky menu behavior
+* Add large featured image header post template
+
+= 1.0.6 - January 29 2019 =
+* Add social sharing integration
+* Add Quna Design Pack plugin integration
+* Add animation effect on back to top button
+* Update main JS
+* Update page template
 
 = 1.0.5 - January 16 2019 =
 * Add color options in customizer
