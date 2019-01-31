@@ -2,7 +2,7 @@
 
 _These changelogs also can be found in the theme's readme.txt file._
 
-= 1.0.7 - February 31 2019 =
+= 1.0.7 - January 31 2019 =
 * Fix improper background color on input fields
 * Update sticky menu behavior
 * Add large featured image header post template
