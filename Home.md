@@ -82,7 +82,7 @@ This option allows you to use page's content to show without site header, sideba
 
 ![Quna Canvas page example screenshot](https://themes.weeizz.com/wp-content/uploads/2019/09/quna-canvas-page-template-example.png)
 
-To enable it, in _**Page Attributes**_ box, choose _**Quna Canvas**_ template.
+To enable, in _**Page Attributes**_ box choose _**Quna Canvas**_ template.
 
 ![Page Attributes box](https://themes.weeizz.com/wp-content/uploads/2019/09/page-attributes.png)
 
