@@ -77,6 +77,11 @@ The demo uses simple single post layout where sidebar disabled. To do so, go to 
 ## Disable sidebar on homepage 
 Go to _**Customize > Page**_; check on the option that reads "Hide right sidebar on home/blog archive page?". In this section you may also want to hide sidebar on default page template. Additionally you can disable comment on homepage and hide its page title as well. 
 
+## Canvas page template
+This option allows you to use page's content to show without header, sidebar and footer. In **Page Attributes** box, enable **Quna Canvas** template.
+
+![Page Attributes box](https://themes.weeizz.com/wp-content/uploads/2019/09/page-attributes.png)
+
 ## Contact/support 
 Send an email to _**kharisblank#gmail^com**_ if you have something I can help. 
 
