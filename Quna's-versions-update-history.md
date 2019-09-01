@@ -1,6 +1,19 @@
-# Latest version 1.0.7
+# Latest version 1.1.0
 
 _These changelogs also can be found in the theme's readme.txt file._
+
+= 1.1.0 - September 1 2019 =
+* Add canvas page template
+* Add hookable elements via plugin or functions
+
+= 1.0.9 - June 7 2019 =
+* Remove Quna Design Pack plugin from list of recommended plugins to install
+* Delete sass folder
+
+= 1.0.8 - February 26 2019 =
+* Update container width on smaller screen
+* Fix floating menu header glitch on scroll up on mobile screens
+* Add basic style for WooCommerce
 
 = 1.0.7 - January 31 2019 =
 * Fix improper background color on input fields
